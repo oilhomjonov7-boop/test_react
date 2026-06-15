@@ -1,8 +1,12 @@
 import React from 'react'
+import Heeder from './components/Heeder'
 
 const App = () => {
   return (
-    <div>App</div>
+    <>
+    <Heeder/>
+    <h1>App</h1>
+    </>
   )
 }
 
